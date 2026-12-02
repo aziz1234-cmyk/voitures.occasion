@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO TN V1 | Vendre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header-v1 clearfix">
+    <a class="logo-v1" href="accueil.html">AUTO <span>TN</span></a>
+    <nav class="nav-v1">
+        <a href="accueil.html">Accueil</a>
+        <a href="experts.html">Experts &amp; Mécaniciens</a>
+        <a href="vendre.html" class="actif">+ Vendre</a>
+    </nav>
+</header>
+<section class="hero-v1">
+    <h1>Déposer une annonce</h1>
+    <p>Ajoutez votre voiture — elle apparaîtra directement dans l'Accueil</p>
+</section>
+<main class="main-v1">
+    <form id="formVendre" class="form-v1">
+        <label for="vMarque">Marque</label>
+        <select id="vMarque" required>
+            <option value="">Choisir...</option>
+            <option>Volkswagen</option><option>Renault</option><option>Peugeot</option>
+            <option>Mercedes</option><option>BMW</option><option>Kia</option>
+            <option>Hyundai</option><option>Toyota</option><option>Dacia</option>
+        </select>
+        <label for="vNom">Modèle</label>
+        <input id="vNom" type="text" placeholder="Ex : Golf 7, Clio 4..." required>
+        <label for="vPrix">Prix (DT)</label>
+        <input id="vPrix" type="number" min="1000" required>
+        <label for="vAnnee">Année</label>
+        <input id="vAnnee" type="number" min="1990" max="2026" required>
+        <label for="vKm">Kilométrage (km)</label>
+        <input id="vKm" type="number" min="0" required>
+        <label for="vVille">Ville</label>
+        <select id="vVille" required>
+            <option value="">Choisir...</option>
+            <option>Tunis</option><option>Ariana</option><option>Sousse</option>
+            <option>Sfax</option><option>Nabeul</option><option>Bizerte</option>
+        </select>
+        <label for="vCarburant">Carburant</label>
+        <select id="vCarburant"><option>Essence</option><option>Diesel</option><option>Hybride</option></select>
+        <label for="vBoite">Boîte</label>
+        <select id="vBoite"><option>Manuelle</option><option>Automatique</option></select>
+        <label for="vTel">Téléphone (8 chiffres)</label>
+        <input id="vTel" type="tel" maxlength="8" required>
+        <label for="vFichierPhoto">Photo depuis le PC (facultatif)</label>
+        <input id="vFichierPhoto" type="file" accept="image/*">
+        <label for="vUrlPhoto">Ou lien URL photo (facultatif)</label>
+        <input id="vUrlPhoto" type="url" placeholder="https://...">
+        <button type="submit" class="btn-or-v1" style="margin-top:1rem;width:100%;">Publier l'annonce</button>
+    </form>
+    <div class="entete-v1 clearfix" style="margin-top:2.5rem;">
+        <h2>Mes annonces publiées</h2>
+        <span id="compteurMesAnnonces">0 annonce(s)</span>
+    </div>
+    <div id="grilleMesAnnonces" class="clearfix"></div>
+</main>
+<footer class="footer-v1">
+    <p><strong>AUTO <span>TN</span></strong> — Version V1 Traditionnelle</p>
+</footer>
+<script src="../shared/js/app.js"></script>
+</body>
+</html>

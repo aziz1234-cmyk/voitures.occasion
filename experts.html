@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO TN V1 | Experts &amp; Mécaniciens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header-v1 clearfix">
+    <a class="logo-v1" href="accueil.html">AUTO <span>TN</span></a>
+    <nav class="nav-v1">
+        <a href="accueil.html">Accueil</a>
+        <a href="experts.html" class="actif">Experts &amp; Mécaniciens</a>
+        <a href="vendre.html">+ Vendre</a>
+    </nav>
+</header>
+<section class="hero-v1">
+    <h1>Experts &amp; Mécaniciens Auto</h1>
+    <p>Contrôle moteur, carrosserie et diagnostic avant achat</p>
+</section>
+<section class="filtres-v1">
+    <select id="filtreVilleExpert"><option value="">Toutes les villes</option></select>
+    <select id="filtreTypeExpert">
+        <option value="">Tous les profils</option>
+        <option value="Mécanicien">Mécanicien</option>
+        <option value="Expert auto">Expert auto</option>
+        <option value="Diagnostic &amp; Tôlerie">Diagnostic &amp; Tôlerie</option>
+    </select>
+    <button type="button" onclick="resetFiltresExperts()">Reset</button>
+</section>
+<main class="main-v1">
+    <div class="entete-v1 clearfix">
+        <h2>Spécialistes disponibles</h2>
+        <span id="compteurExperts">0 spécialiste(s)</span>
+    </div>
+    <div id="grilleExperts" class="clearfix"></div>
+</main>
+<footer class="footer-v1">
+    <p><strong>AUTO <span>TN</span></strong> — Version V1 Traditionnelle</p>
+</footer>
+<script src="../shared/js/app.js"></script>
+</body>
+</html>

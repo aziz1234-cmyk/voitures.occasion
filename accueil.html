@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO TN V1 | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header-v1 clearfix">
+    <a class="logo-v1" href="accueil.html">AUTO <span>TN</span></a>
+    <nav class="nav-v1">
+        <a href="accueil.html" class="actif">Accueil</a>
+        <a href="experts.html">Experts &amp; Mécaniciens</a>
+        <a href="vendre.html">+ Vendre</a>
+    </nav>
+</header>
+<section class="hero-v1">
+    <h1>Voitures d'occasion en Tunisie (V1 Traditionnelle)</h1>
+    <p>Mise en page classique float &amp; clearfix</p>
+</section>
+<section class="filtres-v1">
+    <input id="recherche" type="search" placeholder="Rechercher (Golf 7, Clio, Sousse...)">
+    <select id="filtreMarque"><option value="">Toutes les marques</option></select>
+    <select id="filtreVille"><option value="">Toutes les villes</option></select>
+    <input id="filtreBudget" type="number" placeholder="Budget max (DT)">
+    <button type="button" id="btnFavoris" class="btn-or-v1" onclick="toggleModeFavoris()">Favoris (<span id="nbFavoris">0</span>)</button>
+    <button type="button" onclick="resetFiltres()">Reset</button>
+</section>
+<main class="main-v1">
+    <div class="entete-v1 clearfix">
+        <h2>Annonces disponibles</h2>
+        <span id="compteurVoitures">0 voiture(s)</span>
+    </div>
+    <div id="grilleVoitures" class="clearfix"></div>
+</main>
+<div id="modalDetails" class="modal-v1">
+    <div class="modal-boite-v1">
+        <button type="button" class="modal-fermer-v1" onclick="fermerModal()">&times;</button>
+        <div id="contenuModal"></div>
+    </div>
+</div>
+<footer class="footer-v1">
+    <p><strong>AUTO <span>TN</span></strong> — Version V1 Traditionnelle</p>
+</footer>
+<script src="../shared/js/app.js"></script>
+</body>
+</html>
