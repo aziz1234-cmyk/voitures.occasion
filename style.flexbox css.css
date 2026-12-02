@@ -1,0 +1,56 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background-color: #f3f5f8; color: #18222f; font-size: 1rem; line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column; }
+
+.header-v1 { position: sticky; top: 0; z-index: 100; background-color: #101c2c; color: #ffffff; padding: 1rem 6%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; }
+.logo-v1 { color: #ffffff; text-decoration: none; font-size: clamp(1.3rem, 2vw, 1.6rem); font-weight: 800; }
+.logo-v1 span, .footer-v1 span { color: #f5a623; }
+.nav-v1 { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.nav-v1 a { color: #e2e8f0; text-decoration: none; font-weight: 600; padding: 0.4rem 0.9rem; border-radius: 6px; }
+.nav-v1 a:hover, .nav-v1 a.actif { background-color: #f5a623; color: #101c2c; }
+
+.hero-v1 { background-color: #172a42; color: #ffffff; text-align: center; padding: 2.5rem 6%; }
+.hero-v1 h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: 0.4rem; }
+.hero-v1 p { color: #cbd5e1; font-size: 0.95rem; }
+
+.filtres-v1 { width: 90%; max-width: 72rem; margin: 1.5rem auto 0; background-color: #ffffff; padding: 1rem; border-radius: 10px; border: 1px solid #dce3ec; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.filtres-v1 input, .filtres-v1 select, .filtres-v1 button { flex: 1 1 11rem; padding: 0.6rem 0.8rem; border-radius: 7px; border: 1px solid #cbd5e1; font-size: 0.9rem; background: #fff; }
+.btn-or-v1 { background-color: #f5a623 !important; color: #101c2c !important; border-color: #f5a623 !important; font-weight: 700; cursor: pointer; }
+.filtres-v1 button { font-weight: 600; cursor: pointer; }
+
+.main-v1 { width: 90%; max-width: 72rem; margin: 1.5rem auto 3rem; flex: 1; }
+.entete-v1 { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
+.entete-v1 h2 { font-size: clamp(1.2rem, 2.2vw, 1.5rem); }
+.entete-v1 span { color: #64748b; font-weight: 600; }
+
+#grilleVoitures, #grilleExperts, #grilleMesAnnonces { display: flex; flex-wrap: wrap; gap: 1.3rem; }
+
+.carte-v1 { flex: 1 1 18rem; max-width: 24rem; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.carte-photo-v1 { position: relative; height: 12rem; background-color: #e2e8f0; }
+.carte-photo-v1 img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.badge-v1 { position: absolute; top: 0.65rem; left: 0.65rem; background-color: #101c2c; color: #ffffff; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: 5px; }
+.carte-corps-v1 { padding: 1rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+.carte-corps-v1 h3 { font-size: 1.08rem; }
+.prix-v1 { color: #d48200; font-size: 1.2rem; font-weight: 800; }
+.meta-v1 { font-size: 0.82rem; color: #475569; }
+
+.btn-sombre-v1 { display: inline-block; background-color: #101c2c; color: #ffffff; text-decoration: none; border: none; padding: 0.55rem 0.85rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600; cursor: pointer; margin-right: 0.35rem; }
+.btn-vert-v1 { display: inline-block; background-color: #15803d; color: #ffffff; text-decoration: none; padding: 0.55rem 0.85rem; border-radius: 6px; font-size: 0.85rem; font-weight: 600; }
+
+.form-v1 { background-color: #ffffff; padding: 1.5rem; border-radius: 10px; border: 1px solid #e2e8f0; max-width: 42rem; }
+.form-v1 label { display: block; margin-top: 0.8rem; margin-bottom: 0.25rem; font-weight: 700; font-size: 0.88rem; }
+.form-v1 input, .form-v1 select { width: 100%; padding: 0.6rem 0.75rem; border: 1px solid #cbd5e1; border-radius: 7px; }
+
+.modal-v1 { display: none; position: fixed; inset: 0; background-color: rgba(0, 0, 0, 0.65); z-index: 200; padding: 2rem 1rem; overflow-y: auto; }
+.modal-boite-v1 { position: relative; background-color: #ffffff; max-width: 32rem; margin: 2rem auto; padding: 1.5rem; border-radius: 12px; }
+.modal-fermer-v1 { position: absolute; top: 0.7rem; right: 1rem; background: none; border: none; font-size: 1.6rem; cursor: pointer; }
+.modal-boite-v1 img { width: 100%; height: 14rem; object-fit: cover; border-radius: 8px; margin: 0.75rem 0; }
+
+.footer-v1 { background-color: #101c2c; color: #ffffff; text-align: center; padding: 1.6rem; }
+
+@media (pointer: coarse) {
+    .nav-v1 a, .filtres-v1 button, .btn-sombre-v1, .btn-vert-v1 { min-height: 44px; }
+}
+@media print {
+    .header-v1, .filtres-v1, .modal-v1 { display: none; }
+    body { background-color: #ffffff; }
+}
